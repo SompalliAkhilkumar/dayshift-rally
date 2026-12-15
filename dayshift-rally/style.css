@@ -14,3 +14,40 @@
 @media(pointer:coarse){body.playing .touch-controls{display:flex}body.playing .controls{display:none}body.playing .speed-box{bottom:180px}.controls{display:none}}
 @media(max-width:650px){.topbar{top:12px;left:12px;right:12px}.brand{font-size:22px}.brand-mark{width:24px;height:24px;gap:2px}.brand-mark i{width:6px}.brand-mark i:nth-child(2){height:25px}.brand small{font-size:7px;letter-spacing:2px}.day-pill{top:49px;padding:6px 10px;font-size:9px}.toolbar{gap:4px}.icon-btn{width:33px;height:33px;border-radius:9px}.icon-btn svg{width:17px;height:17px}.map-box{top:72px;right:12px;width:112px;padding:6px}.map-head{font-size:7px;letter-spacing:0}.map-indicator{display:none}.menu-card{left:12px;bottom:20px;width:min(280px,calc(100vw - 24px));padding:15px;border-radius:16px}.menu-card h1{font-size:29px}.speed-box{right:12px;bottom:28px;width:90px;height:70px}.speed-value strong{font-size:24px}.speed-value span{font-size:7px}.gear{top:20px;font-size:9px}.controls{display:none}.race-hud{top:106px;left:16px;transform:none;text-align:left}}
 @media(max-height:520px){.menu-card{bottom:45px;padding:12px;width:260px}.menu-card h1{margin:5px 0;font-size:26px}.menu-card p{margin-bottom:5px}.course-stats{padding:4px 0;margin-bottom:6px}.controls{bottom:5px}.topbar{top:8px}.map-box{top:57px}}
+/* Collection and course artwork */
+.wallet-pill,.balance-badge{display:inline-flex;align-items:center;gap:7px;background:#e0f0d5;border:1px solid #a7c99b;color:#31583b;font-weight:850;border-radius:11px;padding:8px 11px;white-space:nowrap}
+.wallet-pill{height:42px;box-shadow:0 3px 0 #69866740;pointer-events:auto;font-size:15px;font-variant-numeric:tabular-nums}
+.gem-icon,.tiny-car{display:inline-block;color:#39a766;text-shadow:0 1px 0 #1f744b;font-size:20px;line-height:1}
+.wallet-pill:hover,.card-action:hover{filter:brightness(1.06)}
+.course-art{position:relative;overflow:hidden;border-radius:12px;border:1px solid #d4c6ad;margin-bottom:14px;line-height:0}
+.course-art canvas{width:100%;height:75px;display:block;object-fit:cover}
+.course-art span{position:absolute;bottom:6px;left:7px;background:#25333cbd;color:#fff1d5;border-radius:5px;padding:5px 7px;font-size:8px;font-weight:850;letter-spacing:1px;line-height:1}
+.equipped-line{display:flex;align-items:center;gap:7px;color:#59635d;font-weight:750;font-size:12px;margin:-5px 0 10px}
+.tiny-car{font-size:12px;color:#ed5735;text-shadow:none}
+.dialog.wide{width:min(850px,100%)}
+.collection-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-right:36px}
+.collection-heading h2{margin-bottom:0}
+.balance-badge{font-size:13px}
+.reward-badge{margin:0 0 3px}
+.collection-tabs{display:flex;gap:6px;background:#ecdfc8;border-radius:10px;padding:4px;margin:12px 0}
+.collection-tabs button{border:0;background:transparent;padding:8px 13px;border-radius:7px;font-size:13px;font-weight:800}
+.collection-tabs button.active{background:#fff7e9;box-shadow:0 1px 3px #55432b25}
+.collection-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:12px}
+.collection-card{border:1px solid #d5c7ae;background:#fff9ed;border-radius:13px;overflow:hidden;min-width:0;box-shadow:0 2px 0 #9c8a6c26}
+.collection-card.equipped{border:2px solid #6b9b71}
+.collection-card canvas{display:block;width:100%;height:auto;border-bottom:1px solid #d5c7ae}
+.collection-info{padding:10px;display:grid;gap:5px}
+.collection-info strong{font-size:15px;font-weight:850;letter-spacing:-.3px}
+.collection-info small{font-size:11px;color:#69726b;min-height:16px}
+.card-action{background:#e75a38;color:white;border:1px solid #b94026;border-radius:8px;padding:8px;font-size:12px;font-weight:850}
+.collection-info button:disabled{opacity:.75;cursor:default}
+.paint-swatch{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:6px;border:1px solid #26353b33;vertical-align:-1px}
+.speed-fx{position:absolute;inset:0;pointer-events:none;opacity:0;overflow:hidden;mask-image:radial-gradient(ellipse at 50% 50%,transparent 40%,#000 82%)}
+.speed-fx:before{content:"";position:absolute;inset:-25%;background:repeating-conic-gradient(from 4deg at 50% 45%,transparent 0deg 11deg,#fff3d944 11.2deg 11.5deg,transparent 11.8deg 21deg);animation:wind .5s linear infinite}
+@keyframes wind{from{transform:scale(.96)}to{transform:scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.speed-fx:before{animation:none}}
+@media(max-width:650px){.wallet-pill{height:33px;padding:5px 7px;font-size:12px;gap:3px;border-radius:8px}.wallet-pill .gem-icon{font-size:16px}.toolbar{gap:4px}.course-art canvas{height:52px}.course-art{margin-bottom:8px}.collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dialog{padding:17px}.collection-heading{padding-right:29px}.collection-heading .balance-badge{font-size:10px;padding:5px}.collection-info{padding:7px}.collection-info strong{font-size:13px}}
+@media(max-height:520px){.course-art{display:none}.menu-card .equipped-line{margin:0 0 5px}}
+.gem-icon{font-size:0;width:20px;height:20px;text-shadow:none;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 4h14l4 7-11 11L1 11z' fill='%2328794d'/%3E%3Cpath d='M5 4h14l4 7H1z' fill='%2374d48c'/%3E%3Cpath d='M8 4h8l3 7H5z' fill='%23b6f5a9'/%3E%3Cpath d='M1 11h22L12 22z' fill='%233ba965'/%3E%3Cpath d='M5 11h14l-7 11z' fill='%235acb79'/%3E%3Cpath d='M8 4h8l-4 7z' fill='%23e2ffd0'/%3E%3C/svg%3E")}
+.wallet-pill .gem-icon{width:20px;height:20px}
+@media(max-width:650px){.wallet-pill .gem-icon{width:16px;height:16px}}

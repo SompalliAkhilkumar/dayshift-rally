@@ -1,6 +1,6 @@
 {
   "name": "dayshift-rally",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "description": "An original daily 3D browser rally game",
   "scripts": {

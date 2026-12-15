@@ -3,7 +3,7 @@ const http=require('node:http');
 const fs=require('node:fs');
 const path=require('node:path');
 const ROOT=__dirname;
-const DATA=process.env.DAYSHIFT_DATA||path.join(ROOT,'data','records.json');
+const DATA=process.env.DAYSHIFT_DATA||path.join(ROOT,'data','records-v2.json');
 const FILES=new Map([
  ['/', ['index.html','text/html; charset=utf-8']],
  ['/index.html',['index.html','text/html; charset=utf-8']],
@@ -38,7 +38,7 @@ function createServer(){
  }
  return http.createServer((req,res)=>{
   let url;try{url=new URL(req.url,'http://localhost')}catch{return reply(res,400,{error:'Bad URL'})}
-  if(req.method==='GET'&&url.pathname==='/api/health')return reply(res,200,{ok:true});
+  if(req.method==='GET'&&url.pathname==='/api/health')return reply(res,200,{ok:true,version:2});
   if(req.method==='GET'&&url.pathname==='/api/records'){
    let day=url.searchParams.get('map');if(!validDay(day))return reply(res,400,{error:'Invalid course date'});
    return reply(res,200,{records:records[day]||[]});

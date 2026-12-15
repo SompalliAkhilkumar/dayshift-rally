@@ -12,11 +12,13 @@
   <div id="sky"></div>
   <canvas id="world" aria-label="3D rally driving course"></canvas>
   <div class="vignette"></div>
+  <div id="speedFx" class="speed-fx" aria-hidden="true"></div>
   <div id="goalMarker" class="goal-marker"><span class="goal-icon">⚑</span><strong id="goalDistance">540 m</strong><i></i></div>
   <header class="topbar">
     <div class="brand" aria-label="Dayshift Rally"><span class="brand-mark"><i></i><i></i><i></i></span><span>DAYSHIFT<small>RALLY CLUB</small></span></div>
     <div class="day-pill"><span class="live-dot"></span><span id="dayLabel">DAILY COURSE</span></div>
     <div class="toolbar">
+      <button id="walletBtn" class="wallet-pill" title="Open garage" aria-label="Rally Gems, open garage"><span class="gem-icon">◆</span><strong id="walletBalance">150</strong></button>
       <button id="soundBtn" class="icon-btn" aria-label="Toggle sound" title="Toggle sound"></button>
       <button id="settingsBtn" class="icon-btn" aria-label="Settings" title="Settings"></button>
       <button id="pauseBtn" class="icon-btn" aria-label="Pause" title="Pause (Esc)"></button>
@@ -30,17 +32,20 @@
     <canvas id="minimap" width="260" height="180"></canvas>
   </div>
   <section id="menuCard" class="menu-card">
+    <div class="course-art"><canvas id="coursePreview" width="580" height="150"></canvas><span>LANDSCAPE PREVIEW</span></div>
     <div class="eyebrow"><span class="live-dot"></span><span id="challengeLabel">DAILY CHALLENGE</span></div>
     <h1 id="courseTitle">Copper Coast</h1>
     <p id="courseDesc">A fresh route awaits. Reach the gate in the fastest time.</p>
+    <div class="equipped-line"><span class="tiny-car">◆</span><span id="equippedLabel">Trail Pickup · Ember Red</span></div>
     <div class="course-stats">
       <div><span>COURSE</span><strong id="distanceStat">540 m</strong></div>
       <div><span>YOUR BEST</span><strong id="bestStat">—</strong></div>
     </div>
     <button id="driveBtn" class="primary">Drive daily map <span>↗</span></button>
     <div class="secondary-row">
-      <button id="randomBtn" class="secondary">⚄ &nbsp; Random map</button>
-      <button id="boardBtn" class="secondary">♜ &nbsp; Records</button>
+      <button id="mapBtn" class="secondary">Maps</button>
+      <button id="garageBtn" class="secondary">Garage</button>
+      <button id="boardBtn" class="secondary">Records</button>
     </div>
   </section>
   <div id="speedBox" class="speed-box">
@@ -62,7 +67,7 @@
   </div>
   <div id="toast" role="status"></div>
   <div id="overlay" class="overlay hidden">
-    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+    <section id="dialogPanel" class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
       <button id="closeDialog" class="close-btn" aria-label="Close">×</button>
       <div id="dialogContent"></div>
     </section>
