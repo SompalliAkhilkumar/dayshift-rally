@@ -1,0 +1,14 @@
+{
+  "name": "dayshift-rally",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An original daily 3D browser rally game",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "build": "node build.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
